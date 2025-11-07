@@ -1,0 +1,154 @@
+2025-10-31T22:23:40.400+0800	INFO	server/main2.go:103	Logger initialized
+{"level":"INFO","ts":"2025-10-31T22:23:54.089+0800","caller":"server/main2.go:103","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-03T22:48:41.591+0800","caller":"server/main2.go:103","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-03T22:54:30.099+0800","caller":"server/main2.go:104","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-03T22:54:30.099+0800","caller":"db/db.go:23","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"ERROR","ts":"2025-11-03T22:54:30.113+0800","caller":"db/db.go:36","msg":"数据库连接失败","error":"Error 1049 (42000): Unknown database 'blog'"}
+{"level":"INFO","ts":"2025-11-03T22:56:46.940+0800","caller":"server/main2.go:104","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-03T22:56:46.940+0800","caller":"db/db.go:23","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-03T22:56:46.949+0800","caller":"db/db.go:50","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-05T20:36:18.932+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-05T20:36:18.933+0800","caller":"db/db.go:23","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-05T20:36:18.947+0800","caller":"db/db.go:50","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-05T20:36:53.352+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-05T20:36:53.353+0800","caller":"db/db.go:23","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-05T20:36:53.356+0800","caller":"db/db.go:50","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-05T20:45:23.540+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-05T20:45:23.540+0800","caller":"db/db.go:23","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-05T20:45:23.545+0800","caller":"db/db.go:50","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-05T20:45:44.055+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-05T20:45:44.055+0800","caller":"db/db.go:23","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-05T20:45:44.060+0800","caller":"db/db.go:50","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-05T20:59:37.045+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-05T20:59:37.045+0800","caller":"db/db.go:23","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-05T20:59:37.050+0800","caller":"db/db.go:50","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-05T21:47:03.613+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-05T21:47:03.614+0800","caller":"db/db.go:23","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-05T21:47:03.620+0800","caller":"db/db.go:50","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"ERROR","ts":"2025-11-05T21:47:15.449+0800","caller":"handlers/user.go:38","msg":"Failed to create user","error":"Error 1146 (42S02): Table 'blog.users' doesn't exist"}
+{"level":"INFO","ts":"2025-11-05T21:50:21.928+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-05T21:50:21.928+0800","caller":"db/db.go:24","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-05T21:50:21.934+0800","caller":"db/db.go:51","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-06T08:02:05.891+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-06T08:02:05.892+0800","caller":"db/db.go:24","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-06T08:02:05.897+0800","caller":"db/db.go:51","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-06T08:02:15.211+0800","caller":"handlers/user.go:40","msg":" user ","user":{"ID":1,"CreatedAt":"2025-11-05T21:50:34.766+08:00","UpdatedAt":"2025-11-05T21:50:34.766+08:00","DeletedAt":null,"username":"John","pwd":"$2a$10$cd3UEsAne35.o1XlcOxgXe7Driw2LlCEEAlSZ2.7KfC/27LUKKGzS","phone":"+8613666249238","email":"john@example.com","postNum":610106}}
+{"level":"INFO","ts":"2025-11-06T08:02:23.428+0800","caller":"handlers/user.go:40","msg":" user ","user":{"ID":1,"CreatedAt":"2025-11-05T21:50:34.766+08:00","UpdatedAt":"2025-11-05T21:50:34.766+08:00","DeletedAt":null,"username":"John","pwd":"$2a$10$cd3UEsAne35.o1XlcOxgXe7Driw2LlCEEAlSZ2.7KfC/27LUKKGzS","phone":"+8613666249238","email":"john@example.com","postNum":610106}}
+{"level":"ERROR","ts":"2025-11-06T08:02:23.512+0800","caller":"handlers/user.go:42","msg":"Invalid password","error":"crypto/bcrypt: hashedPassword is not the hash of the given password"}
+{"level":"INFO","ts":"2025-11-06T22:03:59.209+0800","caller":"handlers/user.go:40","msg":" user ","user":{"ID":1,"CreatedAt":"2025-11-05T21:50:34.766+08:00","UpdatedAt":"2025-11-05T21:50:34.766+08:00","DeletedAt":null,"username":"John","pwd":"$2a$10$cd3UEsAne35.o1XlcOxgXe7Driw2LlCEEAlSZ2.7KfC/27LUKKGzS","phone":"+8613666249238","email":"john@example.com","postNum":610106}}
+{"level":"ERROR","ts":"2025-11-06T22:03:59.293+0800","caller":"handlers/user.go:42","msg":"Invalid password","error":"crypto/bcrypt: hashedPassword is not the hash of the given password"}
+{"level":"INFO","ts":"2025-11-06T22:04:03.939+0800","caller":"handlers/user.go:40","msg":" user ","user":{"ID":1,"CreatedAt":"2025-11-05T21:50:34.766+08:00","UpdatedAt":"2025-11-05T21:50:34.766+08:00","DeletedAt":null,"username":"John","pwd":"$2a$10$cd3UEsAne35.o1XlcOxgXe7Driw2LlCEEAlSZ2.7KfC/27LUKKGzS","phone":"+8613666249238","email":"john@example.com","postNum":610106}}
+{"level":"INFO","ts":"2025-11-06T22:49:16.773+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-06T22:49:16.773+0800","caller":"db/db.go:24","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-06T22:49:16.779+0800","caller":"db/db.go:51","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-06T22:49:58.086+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-06T22:49:58.087+0800","caller":"db/db.go:25","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-06T22:49:58.092+0800","caller":"db/db.go:52","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-06T23:21:34.073+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-06T23:21:34.074+0800","caller":"db/db.go:25","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-06T23:21:34.079+0800","caller":"db/db.go:52","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-06T23:21:42.570+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-06T23:21:42.571+0800","caller":"db/db.go:25","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-06T23:21:42.575+0800","caller":"db/db.go:52","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-06T23:21:46.492+0800","caller":"handlers/user.go:40","msg":" user ","user":{"ID":1,"CreatedAt":"2025-11-05T21:50:34.766+08:00","UpdatedAt":"2025-11-05T21:50:34.766+08:00","DeletedAt":null,"username":"John","pwd":"$2a$10$cd3UEsAne35.o1XlcOxgXe7Driw2LlCEEAlSZ2.7KfC/27LUKKGzS","phone":"+8613666249238","email":"john@example.com","postNum":610106,"articles":null}}
+{"level":"INFO","ts":"2025-11-06T23:26:01.019+0800","caller":"handlers/user.go:40","msg":" user ","user":{"ID":1,"CreatedAt":"2025-11-05T21:50:34.766+08:00","UpdatedAt":"2025-11-05T21:50:34.766+08:00","DeletedAt":null,"username":"John","pwd":"$2a$10$cd3UEsAne35.o1XlcOxgXe7Driw2LlCEEAlSZ2.7KfC/27LUKKGzS","phone":"+8613666249238","email":"john@example.com","postNum":610106,"articles":null}}
+{"level":"INFO","ts":"2025-11-06T23:32:32.850+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-06T23:32:32.851+0800","caller":"db/db.go:25","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-06T23:32:32.855+0800","caller":"db/db.go:52","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-06T23:32:38.843+0800","caller":"handlers/user.go:40","msg":" user ","user":{"ID":1,"CreatedAt":"2025-11-05T21:50:34.766+08:00","UpdatedAt":"2025-11-05T21:50:34.766+08:00","DeletedAt":null,"username":"John","pwd":"$2a$10$cd3UEsAne35.o1XlcOxgXe7Driw2LlCEEAlSZ2.7KfC/27LUKKGzS","phone":"+8613666249238","email":"john@example.com","postNum":610106,"articles":null}}
+{"level":"INFO","ts":"2025-11-06T23:33:44.221+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-06T23:33:44.221+0800","caller":"db/db.go:25","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-06T23:33:44.226+0800","caller":"db/db.go:52","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-06T23:33:50.230+0800","caller":"handlers/user.go:40","msg":" user ","user":{"ID":1,"CreatedAt":"2025-11-05T21:50:34.766+08:00","UpdatedAt":"2025-11-05T21:50:34.766+08:00","DeletedAt":null,"username":"John","pwd":"$2a$10$cd3UEsAne35.o1XlcOxgXe7Driw2LlCEEAlSZ2.7KfC/27LUKKGzS","phone":"+8613666249238","email":"john@example.com","postNum":610106,"articles":null}}
+{"level":"INFO","ts":"2025-11-06T23:35:19.913+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-06T23:35:19.913+0800","caller":"db/db.go:25","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-06T23:35:19.916+0800","caller":"db/db.go:52","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-06T23:35:27.033+0800","caller":"handlers/user.go:40","msg":" user ","user":{"ID":1,"CreatedAt":"2025-11-05T21:50:34.766+08:00","UpdatedAt":"2025-11-05T21:50:34.766+08:00","DeletedAt":null,"username":"John","pwd":"$2a$10$cd3UEsAne35.o1XlcOxgXe7Driw2LlCEEAlSZ2.7KfC/27LUKKGzS","phone":"+8613666249238","email":"john@example.com","postNum":610106,"articles":null}}
+{"level":"INFO","ts":"2025-11-06T23:35:40.536+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title","content":"content","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:33:04.763+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-07T15:33:04.763+0800","caller":"db/db.go:25","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-07T15:33:04.793+0800","caller":"db/db.go:52","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-07T15:33:10.313+0800","caller":"handlers/user.go:40","msg":" user ","user":{"ID":1,"CreatedAt":"2025-11-05T21:50:34.766+08:00","UpdatedAt":"2025-11-05T21:50:34.766+08:00","DeletedAt":null,"username":"John","pwd":"$2a$10$cd3UEsAne35.o1XlcOxgXe7Driw2LlCEEAlSZ2.7KfC/27LUKKGzS","phone":"+8613666249238","email":"john@example.com","postNum":610106,"articles":null}}
+{"level":"INFO","ts":"2025-11-07T15:35:26.028+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-07T15:35:26.029+0800","caller":"db/db.go:25","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-07T15:35:26.034+0800","caller":"db/db.go:52","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-07T15:35:32.510+0800","caller":"handlers/user.go:40","msg":" user ","user":{"ID":1,"CreatedAt":"2025-11-05T21:50:34.766+08:00","UpdatedAt":"2025-11-05T21:50:34.766+08:00","DeletedAt":null,"username":"John","pwd":"$2a$10$cd3UEsAne35.o1XlcOxgXe7Driw2LlCEEAlSZ2.7KfC/27LUKKGzS","phone":"+8613666249238","email":"john@example.com","postNum":610106,"articles":null}}
+{"level":"INFO","ts":"2025-11-07T15:39:29.485+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:31.131+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:31.715+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:32.144+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:32.592+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:33.029+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:33.437+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:33.874+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:34.279+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:34.702+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:35.058+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:35.454+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:35.769+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:36.076+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:37.001+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:37.424+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:37.803+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:38.156+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:38.583+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:38.926+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:40.445+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:40.842+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:41.164+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:41.527+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:41.853+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:42.231+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:42.519+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:42.838+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:43.141+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:43.800+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:44.218+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:44.552+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:44.991+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:45.920+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:46.380+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:46.808+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:47.314+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:47.685+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:48.141+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:48.701+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:49.694+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T15:39:52.264+0800","caller":"handlers/article.go:27","msg":" article ","article":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"title":"title2","content":"conte3nt","user_id":1}}
+{"level":"INFO","ts":"2025-11-07T16:04:13.405+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-07T16:04:13.406+0800","caller":"db/db.go:25","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-07T16:04:13.410+0800","caller":"db/db.go:52","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-07T16:05:06.126+0800","caller":"handlers/user.go:40","msg":" user ","user":{"ID":1,"CreatedAt":"2025-11-05T21:50:34.766+08:00","UpdatedAt":"2025-11-05T21:50:34.766+08:00","DeletedAt":null,"username":"John","pwd":"$2a$10$cd3UEsAne35.o1XlcOxgXe7Driw2LlCEEAlSZ2.7KfC/27LUKKGzS","phone":"+8613666249238","email":"john@example.com","postNum":610106,"articles":null}}
+{"level":"INFO","ts":"2025-11-07T16:06:53.644+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-07T16:06:53.644+0800","caller":"db/db.go:25","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-07T16:06:53.649+0800","caller":"db/db.go:52","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-07T16:06:58.075+0800","caller":"handlers/user.go:40","msg":" user ","user":{"ID":1,"CreatedAt":"2025-11-05T21:50:34.766+08:00","UpdatedAt":"2025-11-05T21:50:34.766+08:00","DeletedAt":null,"username":"John","pwd":"$2a$10$cd3UEsAne35.o1XlcOxgXe7Driw2LlCEEAlSZ2.7KfC/27LUKKGzS","phone":"+8613666249238","email":"john@example.com","postNum":610106,"articles":null}}
+{"level":"INFO","ts":"2025-11-07T16:07:42.203+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-07T16:07:42.204+0800","caller":"db/db.go:25","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-07T16:07:42.209+0800","caller":"db/db.go:52","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-07T16:10:01.143+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-07T16:10:01.144+0800","caller":"db/db.go:25","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-07T16:10:01.149+0800","caller":"db/db.go:52","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-07T16:10:09.307+0800","caller":"handlers/article.go:91","msg":"startIndexStr ","startIndexStr":"0","pageSizeStr":"10"}
+{"level":"INFO","ts":"2025-11-07T16:10:52.684+0800","caller":"handlers/article.go:91","msg":"startIndexStr ","startIndexStr":"0","pageSizeStr":"10"}
+{"level":"INFO","ts":"2025-11-07T16:14:23.536+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-07T16:14:23.537+0800","caller":"db/db.go:25","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-07T16:14:23.542+0800","caller":"db/db.go:52","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-07T16:14:34.100+0800","caller":"handlers/article.go:91","msg":"startIndexStr ","startIndexStr":"0","pageSizeStr":"\"11\""}
+{"level":"INFO","ts":"2025-11-07T16:17:13.419+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-07T16:17:13.419+0800","caller":"db/db.go:25","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-07T16:17:13.423+0800","caller":"db/db.go:52","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-07T16:17:16.843+0800","caller":"handlers/article.go:91","msg":"startIndexStr ","startIndexStr":"0","pageSizeStr":"\"11\""}
+{"level":"ERROR","ts":"2025-11-07T16:17:16.843+0800","caller":"handlers/article.go:99","msg":"startIndexStr ","error":"strconv.Atoi: parsing \"\\\"11\\\"\": invalid syntax"}
+{"level":"INFO","ts":"2025-11-07T16:17:26.518+0800","caller":"handlers/article.go:91","msg":"startIndexStr ","startIndexStr":"0","pageSizeStr":"11"}
+{"level":"INFO","ts":"2025-11-07T16:17:38.132+0800","caller":"handlers/article.go:91","msg":"startIndexStr ","startIndexStr":"3","pageSizeStr":"11"}
+{"level":"INFO","ts":"2025-11-07T16:37:06.857+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-07T16:37:06.857+0800","caller":"db/db.go:25","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-07T16:37:06.863+0800","caller":"db/db.go:52","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-07T16:39:06.960+0800","caller":"handlers/user.go:40","msg":" user ","user":{"ID":1,"CreatedAt":"2025-11-05T21:50:34.766+08:00","UpdatedAt":"2025-11-05T21:50:34.766+08:00","DeletedAt":null,"username":"John","pwd":"$2a$10$cd3UEsAne35.o1XlcOxgXe7Driw2LlCEEAlSZ2.7KfC/27LUKKGzS","phone":"+8613666249238","email":"john@example.com","postNum":610106,"articles":null,"comments":null}}
+{"level":"INFO","ts":"2025-11-07T16:39:34.196+0800","caller":"handlers/article.go:124","msg":" comment ","comment":{"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"content":"我是评论","user_id":1,"Article_id":1}}
+{"level":"INFO","ts":"2025-11-07T16:40:23.824+0800","caller":"handlers/article.go:91","msg":"startIndexStr ","startIndexStr":"0","pageSizeStr":"11"}
+{"level":"INFO","ts":"2025-11-07T16:52:44.378+0800","caller":"server/main2.go:85","msg":"Logger initialized"}
+{"level":"INFO","ts":"2025-11-07T16:52:44.379+0800","caller":"db/db.go:25","msg":"准备连接数据库","database":"blog","host":"localhost","port":3306}
+{"level":"INFO","ts":"2025-11-07T16:52:44.384+0800","caller":"db/db.go:52","msg":"数据库连接成功","database":"blog","max_idle_conns":10,"max_open_conns":20}
+{"level":"INFO","ts":"2025-11-07T16:52:55.323+0800","caller":"handlers/article.go:92","msg":"startIndexStr ","startIndexStr":"0","pageSizeStr":"11"}

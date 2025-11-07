@@ -1,0 +1,20 @@
+log:
+  level: "info"               # 日志级别: debug, info, warn, error
+  format: "json"              # 输出格式: console(开发), json(生产)
+  output_path: "logs/app.log" # 日志输出路径
+  max_size: 10                # 单个日志文件最大尺寸(MB)
+  max_age: 7                  # 日志文件保存天数
+  max_backups: 30             # 最大备份文件数
+  compress: true              # 是否压缩备份文件
+  console: true               # 是否同时输出到控制台
+
+mysql:
+  host: "localhost"
+  port: 3306
+  username: "root"
+  password: "123456"
+  database: "blog"
+  charset: "utf8mb4"
+  max_open_conns: 20          # 最大打开连接数
+  max_idle_conns: 10          # 最大空闲连接数
+  conn_max_lifetime: 3600     # 连接最大生命周期(秒)
